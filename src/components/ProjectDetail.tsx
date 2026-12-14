@@ -9,7 +9,7 @@ import { projects, type Project } from "@/lib/data";
 function Zoom({ src, alt }: { src: string; alt: string }) {
   return (
     <>
-      <img src={src} alt={alt} />
+      <img loading="lazy" decoding="async" src={src} alt={alt} />
       <a data-fancybox="gallery" data-no-swup="" href={src} className="mil-zoom-btn">
         <img src="/img/icons/zoom.svg" alt="zoom" />
       </a>

@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 import { projects, site } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/portfolio-1" },
   title: `Selected work | ${site.name}`,
   description: "Full-stack web and mobile projects across fintech, food, relocation and business operations.",
 };
@@ -59,7 +60,7 @@ export default function Page() {
                 >
                   <div className={`mil-cover-frame ${wide ? "mil-hori" : "mil-vert"} mil-up`}>
                     <div className="mil-cover">
-                      <img src={project.cover} alt={project.title} />
+                      <img loading="lazy" decoding="async" src={project.cover} alt={project.title} />
                     </div>
                   </div>
                   <div className="mil-descr">

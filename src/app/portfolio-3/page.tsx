@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { projects, site } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/portfolio-3" },
   title: `Project highlights | ${site.name}`,
   description: "A slider walkthrough of selected full-stack web and mobile projects.",
 };

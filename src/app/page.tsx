@@ -7,9 +7,10 @@ import type { Metadata } from "next";
 import { clients, projects, services, site } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: `${site.name} | ${site.role}`,
   description:
-    "Abiodun Prosper is a Lagos-based software engineer building web, mobile and AI-enabled products with TypeScript, React, React Native, Next.js, NestJS and Laravel.",
+    "Abiodun Prosper is a Lagos-based full-stack software engineer with banking, fintech and technical leadership experience.",
 };
 
 
@@ -34,13 +35,13 @@ export default function Page() {
         <div className="container">
           <div className="mil-banner-content mil-up">
             <h1 className="mil-muted mil-mb-60">
-              Software
+              Software{' '}
               <span className="mil-thin">Engineer</span>
             </h1>
             <div className="row">
               <div className="col-md-7 col-lg-5">
-                <p className="mil-light-soft mil-mb-60">
-                  Building web, mobile, and AI-enabled products from idea to release. I&apos;m Abiodun Prosper, a software engineer in Lagos, Nigeria, working across TypeScript, React, React Native, Next.js, Node.js and NestJS.
+                <p className="mil-light mil-mb-60">
+                  I&apos;m Abiodun Prosper, a full-stack software engineer in Lagos, Nigeria. I build web and mobile products and the APIs behind them, with experience in banking, fintech and technical leadership.
                 </p>
               </div>
             </div>
@@ -64,7 +65,7 @@ export default function Page() {
                   </text>
                 </g>
               </svg>
-              <a href="#about" className="mil-button mil-arrow-place mil-icon-button mil-arrow-down"></a>
+              <a href="#about" className="mil-button mil-arrow-place mil-icon-button mil-arrow-down" aria-label="Scroll to About"></a>
             </div>
           </div>
         </div>
@@ -84,9 +85,9 @@ export default function Page() {
                 <span className="mil-thin">Prosper</span>
               </h2>
               <p className="mil-up mil-mb-30">
-                I&apos;ve been building software since 2020 — five years of shipping web and mobile products across
-                fintech, eCommerce, food and edtech. React and React Native on the front, Node.js, NestJS and Laravel
-                behind them, all in TypeScript.
+                I&apos;ve worked in digital product development since 2020, starting in UI/UX and moving into full-stack
+                engineering. I build with React, Next.js and React Native on the front end and Node.js, NestJS and
+                Laravel on the back end.
               </p>
               <p className="mil-up mil-mb-30">
                 I started out in UI/UX, and that still shapes how I work: I&apos;d rather understand the problem and
@@ -99,7 +100,7 @@ export default function Page() {
               </p>
               <div className="mil-about-quote">
                 <div className="mil-avatar mil-up">
-                  <img src="/img/photo/prospa-about.jpg" alt="Abiodun Prosper" />
+                  <img loading="lazy" decoding="async" src="/img/photo/prospa-about.jpg" alt="Abiodun Prosper" />
                 </div>
                 <h6 className="mil-quote mil-up">
                   Design through
@@ -114,7 +115,7 @@ export default function Page() {
             <div className="mil-about-photo mil-mb-90">
               <div className="mil-lines-place"></div>
               <div className="mil-up mil-img-frame" style={{ paddingBottom: "160%" }}>
-                <img src="/img/photo/prospa-about.jpg" alt="Abiodun Prosper" className="mil-scale" data-value-1="1" data-value-2="1.2" />
+                <img loading="lazy" decoding="async" src="/img/photo/prospa-about.jpg" alt="Abiodun Prosper" className="mil-scale" data-value-1="1" data-value-2="1.2" />
               </div>
             </div>
           </div>
@@ -142,7 +143,7 @@ export default function Page() {
             </div>
             <div className="mil-complex-text justify-content-center mil-up mil-mb-15">
               <span className="mil-text-image">
-                <img src="/img/photo/prospa-at-work.jpg" alt="Abiodun Prosper working at his desk" />
+                <img loading="lazy" decoding="async" src="/img/photo/prospa-at-work.jpg" alt="Abiodun Prosper working at his desk" />
               </span>
               <h2 className="mil-h1 mil-muted mil-center">
                 Product
@@ -214,7 +215,7 @@ export default function Page() {
                 <div className="col-sm-6">
                   {[featured[0], featured[2]].map((project) => (
                     <div className="mil-team-card mil-selected-project-card mil-up mil-mb-30" key={project.route}>
-                      <img src={project.cover} alt={project.title} />
+                      <img loading="lazy" decoding="async" src={project.cover} alt={project.title} />
                       <div className="mil-description">
                         <div className="mil-secrc-text">
                           <h5 className="mil-muted mil-mb-5">
@@ -233,7 +234,7 @@ export default function Page() {
                   </p>
                   {[featured[1], featured[3]].map((project) => (
                     <div className="mil-team-card mil-selected-project-card mil-up mil-mb-30" key={project.route}>
-                      <img src={project.cover} alt={project.title} />
+                      <img loading="lazy" decoding="async" src={project.cover} alt={project.title} />
                       <div className="mil-description">
                         <div className="mil-secrc-text">
                           <h5 className="mil-muted mil-mb-5">
@@ -261,7 +262,7 @@ export default function Page() {
             {[...clients, ...clients].map((client, i) => (
               <div className="swiper-slide" key={`${client.name}-${i}`}>
                 <div className="mil-partner-frame" style={{ width: client.width }}>
-                  <img src={client.logo} alt={client.name} />
+                  <img loading="lazy" decoding="async" src={client.logo} alt={client.name} />
                 </div>
               </div>
             ))}

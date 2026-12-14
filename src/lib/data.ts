@@ -13,6 +13,7 @@ export const site = {
   availability: "Open to remote roles and selected product engagements",
   cv: "/Abiodun-Prosper-CV.pdf",
   github: "https://github.com/AbiProspa",
+  source: "https://github.com/AbiProspa/My-Portfolio",
   linkedin: "https://www.linkedin.com/in/abiodun-prosper-aa1428261/",
 };
 
@@ -204,7 +205,6 @@ export const projects: Project[] = [
     category: "Website · Automation",
     cover: "/img/works/5.jpg",
     gallery: ["/img/works/5/1.jpg", "/img/works/5/2.jpg", "/img/works/5/3.jpg", "/img/works/5/4.jpg", "/img/works/5/5.jpg", "/img/works/5/6.jpg"],
-    link: "https://ngo-foundation-self.vercel.app/",
     client: "Esther Olatunji Foundation",
     role: "Website and workflow development",
     status: "Preview",
@@ -240,7 +240,6 @@ export const projects: Project[] = [
     category: "Fintech · Website",
     cover: "/img/works/7.jpg",
     gallery: ["/img/works/7/1.jpg", "/img/works/7/2.jpg", "/img/works/7/3.jpg"],
-    link: "https://altbank-custom-card-landingpage.vercel.app/our-cards",
     client: "The Alternative Bank",
     role: "Full-stack product development",
     stack: ["Next.js", "Laravel"],
@@ -348,11 +347,11 @@ export const resume = [
       "Develop a mobile-first internal banking operations application with React Native and Next.js, integrated with Node.js and Express services. Workflow and UI refinements, with Redux state management, improved transaction completion speed by 30%.",
   },
   {
-    years: "Aug 2023 — Present",
+    years: "Aug 2023 — Feb 2025",
     role: "Lead Engineer (Contract · Remote)",
     company: "Devnnova",
     summary:
-      "Lead engineering for Entrant across a React Native mobile app, Next.js web platform, Next.js admin portal and NestJS backend. Led the consolidation of a legacy Java/Spring Boot backend into a single NestJS + PostgreSQL service with 40+ feature modules, and integrated OpenAI and Claude APIs into support and WhatsApp automation workflows.",
+      "Led engineering for Entrant across a React Native mobile app, Next.js web platform, Next.js admin portal and NestJS backend. Led the consolidation of a legacy Java/Spring Boot backend into a single NestJS + PostgreSQL service with 40+ feature modules, and integrated OpenAI and Claude APIs into support and WhatsApp automation workflows.",
   },
   {
     years: "Jan 2022 — Aug 2023",

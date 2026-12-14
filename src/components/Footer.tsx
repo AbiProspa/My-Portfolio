@@ -47,6 +47,9 @@ export default function Footer() {
                       <a href={site.github} target="_blank" rel="noreferrer" className="mil-light-soft">GitHub</a>
                     </li>
                     <li>
+                      <a href={site.source} target="_blank" rel="noreferrer" className="mil-light-soft">Portfolio source</a>
+                    </li>
+                    <li>
                       <a href={site.linkedin} target="_blank" rel="noreferrer" className="mil-light-soft">LinkedIn</a>
                     </li>
                     <li>

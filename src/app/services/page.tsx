@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 import { services, site } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: `Services | ${site.name}`,
   description: "Full-stack product development, mobile apps, backend APIs and integrations, and product UI/UX.",
 };

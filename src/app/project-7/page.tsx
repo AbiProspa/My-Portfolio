@@ -7,6 +7,7 @@ import { projects, site } from "@/lib/data";
 const project = projects.find((p) => p.route === "/project-7");
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/project-7" },
   title: project ? `${project.title} | ${site.name}` : site.name,
   description: project?.intro,
 };

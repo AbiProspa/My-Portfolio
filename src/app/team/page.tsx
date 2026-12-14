@@ -8,6 +8,7 @@ import type { Metadata } from "next";
 import { education, resume, site, skills } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/team" },
   title: `Experience | ${site.name}`,
   description: "Professional experience, technical skills, education and certifications for Abiodun Prosper, software engineer in Lagos, Nigeria.",
 };
@@ -57,7 +58,7 @@ export default function Page() {
                 <span className="mil-thin">to release</span>
               </h2>
               <p className="mil-up mil-mb-30">
-                I&apos;m a software engineer with 5+ years building digital products, and hands-on software development experience since 2020. My work spans fintech, eCommerce and edtech — React, Next.js, Vue and React Native on the front, with Node.js, NestJS, Express and Laravel behind them.
+                I&apos;ve worked in digital product development since 2020, starting in UI/UX and moving into full-stack engineering. My work spans fintech, eCommerce and edtech — React, Next.js, Vue and React Native on the front, with Node.js, NestJS, Express and Laravel behind them.
               </p>
               <p className="mil-up mil-mb-60">
                 That includes payment integrations, databases, authentication and AI-powered workflows, supported by a UI/UX foundation and a product-minded approach from first sketch to deployed code.

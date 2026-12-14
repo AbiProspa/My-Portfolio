@@ -50,7 +50,7 @@ export default function OpengraphImage() {
           </div>
           {/* one line at this size — wrapping crowds the card */}
           <div style={{ fontSize: 46, lineHeight: 1.3, marginTop: 18, color: "rgba(255,255,255,0.6)" }}>
-            Web, mobile &amp; AI-enabled products
+            Full-stack web &amp; mobile products
           </div>
         </div>
 

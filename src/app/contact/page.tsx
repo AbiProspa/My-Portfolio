@@ -8,6 +8,7 @@ import type { Metadata } from "next";
 import { site } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: `Contact | ${site.name}`,
   description: "Get in touch with Abiodun Prosper about software engineering roles and product work.",
 };

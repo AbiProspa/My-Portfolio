@@ -5,7 +5,6 @@ import type { Metadata } from "next";
 import Script from "next/script";
 
 import Cursor from "@/components/Cursor";
-import Preloader from "@/components/Preloader";
 import MenuFrame from "@/components/MenuFrame";
 import Frame from "@/components/Frame";
 import TemplateRuntime from "@/components/TemplateRuntime";
@@ -16,20 +15,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: `${site.name} | ${site.role}`, template: "%s" },
   description:
-    "Abiodun Prosper is a Lagos-based software engineer building web, mobile and AI-enabled products with TypeScript, React, React Native, Next.js, NestJS and Laravel.",
-  alternates: { canonical: "/" },
+    "Abiodun Prosper is a Lagos-based full-stack software engineer with banking, fintech and technical leadership experience.",
   openGraph: {
     title: `${site.name} | ${site.role}`,
-    description: "Software engineer building web, mobile and AI-enabled products across fintech, commerce and newcomer services.",
+    description: "Full-stack software engineer building web, mobile and backend products across banking, fintech and newcomer services.",
     type: "website",
-    url: "/",
     siteName: site.name,
     locale: "en_NG",
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} | ${site.role}`,
-    description: "Software engineer building web, mobile and AI-enabled products across fintech, commerce and newcomer services.",
+    description: "Full-stack software engineer building web, mobile and backend products across banking, fintech and newcomer services.",
     creator: "@Abi_Prospa",
   },
 };
@@ -40,8 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* bootstrap grid css */}
         <link rel="stylesheet" href="/css/plugins/bootstrap-grid.css" />
-        {/* font awesome css */}
-        <link rel="stylesheet" href="/css/plugins/font-awesome.min.css" />
         {/* swiper css */}
         <link rel="stylesheet" href="/css/plugins/swiper.min.css" />
         {/* fancybox css */}
@@ -57,10 +52,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* cursor */}
           <Cursor />
           {/* cursor end */}
-
-          {/* preloader */}
-          <Preloader />
-          {/* preloader end */}
 
           {/* scrollbar progress */}
           <div className="mil-progress-track">

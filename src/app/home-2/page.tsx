@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { site, socials } from "@/lib/data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/home-2" },
   title: `About | ${site.name}`,
   description: "Abiodun Prosper — Lagos-based software engineer working across TypeScript, React, React Native, Next.js, NestJS and Laravel.",
 };
