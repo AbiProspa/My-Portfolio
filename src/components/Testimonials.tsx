@@ -8,6 +8,8 @@ export default function Testimonials() {
   const swipeStartX = useRef<number | null>(null);
   const activeTestimonial = testimonials[activeIndex];
 
+  if (!activeTestimonial) return null;
+
   const showPrevious = () =>
     setActiveIndex((currentIndex) => (currentIndex - 1 + testimonials.length) % testimonials.length);
   const showNext = () => setActiveIndex((currentIndex) => (currentIndex + 1) % testimonials.length);

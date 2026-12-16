@@ -392,62 +392,13 @@ export const clients = [
   { name: "Yummeals", logo: "/img/partners/yummeals.svg", width: "110px" },
 ];
 
-/** Replace these placeholders with client-approved names, roles, photos and quotes. */
-export const testimonials = [
-  {
-    name: "Client 1",
-    role: "Role · Company",
-    initials: "C1",
-    image: "/img/testy/tes1.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 2",
-    role: "Role · Company",
-    initials: "C2",
-    image: "/img/testy/tes2.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 3",
-    role: "Role · Company",
-    initials: "C3",
-    image: "/img/testy/tes3.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 4",
-    role: "Role · Company",
-    initials: "C4",
-    image: "/img/testy/tes4.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 5",
-    role: "Role · Company",
-    initials: "C5",
-    image: "/img/testy/tes5.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 6",
-    role: "Role · Company",
-    initials: "C6",
-    image: "/img/testy/tes6.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 7",
-    role: "Role · Company",
-    initials: "C7",
-    image: "/img/testy/tes7.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-  {
-    name: "Client 8",
-    role: "Role · Company",
-    initials: "C8",
-    image: "/img/testy/tes8.jpg",
-    quote: "Add an approved client testimonial here.",
-  },
-];
+type Testimonial = {
+  name: string;
+  role: string;
+  initials: string;
+  image?: string;
+  quote: string;
+};
+
+// Add testimonials here once the client has approved them for publication.
+export const testimonials: Testimonial[] = [];
