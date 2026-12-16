@@ -1,29 +1,12 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
 import { testimonials } from "@/lib/data";
 
 export default function Testimonials() {
   const [activeIndex, setActiveIndex] = useState(0);
   const swipeStartX = useRef<number | null>(null);
   const activeTestimonial = testimonials[activeIndex];
-
-  if (!activeTestimonial) {
-    return (
-      <section className="mil-soft-bg mil-client-voices" aria-labelledby="testimonials-heading">
-        <div className="container mil-center mil-p-120-120">
-          <h2 id="testimonials-heading" className="mil-up mil-mb-30">
-            Client <span className="mil-thin">Voices</span>
-          </h2>
-          <p className="mil-up mil-mb-30">References are available on request.</p>
-          <Link href="/contact" className="mil-button mil-arrow-place mil-up">
-            <span>Request a reference</span>
-          </Link>
-        </div>
-      </section>
-    );
-  }
 
   const showPrevious = () =>
     setActiveIndex((currentIndex) => (currentIndex - 1 + testimonials.length) % testimonials.length);
